@@ -69,7 +69,9 @@ Start the Streamlit dashboard:
 ```bash
 streamlit run app.py
 ```
+### Wokwi Simulation
 
+[Click here to view the Wokwi simulation](https://wokwi.com/projects/480407267300602881)
 ## 7. Project Demonstration
 
 The system includes a Wokwi simulation, ThingSpeak cloud monitoring, and an interactive dashboard for visualizing sensor readings and AI predictions.
